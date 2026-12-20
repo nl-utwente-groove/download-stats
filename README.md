@@ -58,7 +58,7 @@ and the READ-ME text asset are left out; both stay in the data.
 
 <!-- totals -->
 
-As of 2026-12-19, cumulative since each release was published on GitHub.
+As of 2026-12-20, cumulative since each release was published on GitHub.
 
 | Release | bin | bin+doc | installers | yFiles add-on | total |
 |---|---:|---:|---:|---:|---:|
@@ -68,7 +68,7 @@ As of 2026-12-19, cumulative since each release was published on GitHub.
 | 7.7.0 | 3 | 2 | 9 | 0 | **14** |
 | 7.6.1 | 10 | 3 | 8 | 0 | **21** |
 | 7.6.0 | 6 | 4 | 13 | 0 | **23** |
-| 7.5.3 | 871 | 20 | 0 | 0 | **891** |
+| 7.5.3 | 901 | 20 | 0 | 0 | **921** |
 | 7.5.2 | 37 | 23 | 0 | 0 | **60** |
 | 7.5.1 | 7 | 7 | 0 | 0 | **14** |
 | 7.4.3 | 55 | 69 | 0 | 0 | **124** |
@@ -94,7 +94,7 @@ As of 2026-12-19, cumulative since each release was published on GitHub.
 | 6.8.2 | 14 | 13 | 0 | 0 | **27** |
 | 6.8.1 | 39 | 43 | 0 | 0 | **82** |
 | 6.8.0 | 26 | 18 | 0 | 0 | **44** |
-| **all** | 1445 | 536 | 57 | 0 | **2038** |
+| **all** | 1475 | 536 | 57 | 0 | **2068** |
 
 <!-- /totals -->
 
